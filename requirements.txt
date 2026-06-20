@@ -3,7 +3,7 @@ pandas
 ipykernel
 openai
 tqdm
-langchain==0.0.133
+langchain==1.3.9
 PyYAML
 matplotlib
 seaborn
